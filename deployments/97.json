@@ -1,0 +1,40 @@
+{
+  "network": "BNB Smart Chain testnet",
+  "chainId": 97,
+  "deployedAt": "2026-09-10T11:01:09.226Z",
+  "deployer": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+  "token": "0x029B97c5F5500B178DdE78f5859acF7003AbDFaf",
+  "pair": "0x38409d9B3426C87CFb18a7Dc2bC50B2757a3746E",
+  "swapReceiver": "0x346DF005986935B1de8F809BA74E9120752E76Fd",
+  "router": "0xD99D1c33F9fC3444f8101754aBC46c52416550D1",
+  "usdt": "0x21C93bCb603eA365C627F4A7D3429e043A53A26A",
+  "totalSupply": "1000000000000000000000000000",
+  "tokensPerPointDay": "1000000000000000000000",
+  "swapThreshold": "100000000000000000000000",
+  "tiers": [
+    {
+      "liquidityUsdFloor": "25000000000000000000000",
+      "sellTaxBps": 500
+    },
+    {
+      "liquidityUsdFloor": "50000000000000000000000",
+      "sellTaxBps": 400
+    },
+    {
+      "liquidityUsdFloor": "100000000000000000000000",
+      "sellTaxBps": 300
+    },
+    {
+      "liquidityUsdFloor": "250000000000000000000000",
+      "sellTaxBps": 200
+    },
+    {
+      "liquidityUsdFloor": "500000000000000000000000",
+      "sellTaxBps": 100
+    },
+    {
+      "liquidityUsdFloor": "115792089237316195423570985008687907853269984665640564039457584007913129639935",
+      "sellTaxBps": 0
+    }
+  ]
+}

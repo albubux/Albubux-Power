@@ -1,0 +1,7 @@
+.env
+node_modules/
+cache/
+artifacts/
+coverage/
+deployments/*.recovery.json
+delivery/

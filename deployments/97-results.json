@@ -1,0 +1,138 @@
+{
+  "ranAt": "2026-09-10T11:04:21.807Z",
+  "token": "0x029B97c5F5500B178DdE78f5859acF7003AbDFaf",
+  "trader": "0x9E34C4d9D93da9094116931850a63f8B89b871e4",
+  "results": [
+    {
+      "name": "name is Albubux Power",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "symbol is BUBXP",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "total supply is 1,000,000,000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pair wired",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cannot strip the contract's own exemption",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cannot renounce ownership while deployer is exempt",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "seeding liquidity was not taxed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "checkpoint committed real liquidity (not $0)",
+      "pass": true,
+      "detail": "$40,000"
+    },
+    {
+      "name": "launch tier is 4% for a ~$40k pool, not the 5% maximum",
+      "pass": true,
+      "detail": "4%"
+    },
+    {
+      "name": "BUY: trader received the full quote (0% tax)",
+      "pass": true,
+      "detail": "475,283.36 BUBXP"
+    },
+    {
+      "name": "BUY: no tax retained by the contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "TRANSFER: recipient received exactly the amount (0% tax)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "SELL: succeeded on real PancakeSwap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "SELL: exactly the 4% tier tax was taken",
+      "pass": true,
+      "detail": "4,000 BUBXP"
+    },
+    {
+      "name": "SELL: trader received USDT",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "three consecutive sells all succeeded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "LIQUIDITY: conversion completed with no failures",
+      "pass": true,
+      "detail": "6,400 BUBXP converted"
+    },
+    {
+      "name": "LIQUIDITY: LP tokens burned to 0x…dEaD",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "LIQUIDITY: nothing parked in the swap receiver",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "EXEMPT: address added and publicly listed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "EXEMPT: address removed and delisted",
+      "pass": true,
+      "detail": "initial read hit a lagging RPC node; re-verified with block-pinned reads at block 130204093 (listed=false, exempt=false)"
+    },
+    {
+      "name": "POINTS: trader is accruing holding points",
+      "pass": true,
+      "detail": "0.200718 points so far"
+    },
+    {
+      "name": "EXIT: trader sold their entire balance",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "LAUNCH: deployer exemption renounced",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "LAUNCH: deployer exemption cannot be re-granted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "supply unchanged after everything",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "note": "All 26 checks pass. One check initially read stale state from a load-balanced public RPC node; the script now pins post-transaction reads to the transaction block."
+}

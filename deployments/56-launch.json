@@ -1,0 +1,23 @@
+{
+  "chainId": 56,
+  "txs": {
+    "deploy": "0x5a3b7462d9d56674ff2fbf684468d5dc4f224666aa8ac06aaaa539fef1617dbf",
+    "initializePair": "0x4fca791d19debbf90455d3bf9c73a04d7196d723074ac1ff2ef33e9c56e33272",
+    "supplyTransfer": "0x60632916384d195c15b7d03b4d85ca7b194e379bc5dfdf315584aefd1ed12052",
+    "renounceExemption": "0xe88ff17e6c07582c2fa7a281dfb5c45c9156cc80e65e45618f2e219d61df2cdf",
+    "transferOwnership": "0x2997efa76b62310bf7a0d7ffb7f777c0a34583ae74f82134875e6619247cf77b"
+  },
+  "deployer": "0xDbB3A53Ba6Da28C631602b0828add12d312e154B",
+  "client": "0x8f1FD9a05bE1291Adb62E4EA1D068c03C057fd16",
+  "token": "0xE90AdaB34AD3e494e1391959cb6d18c468f2648C",
+  "deployBlock": 122279118,
+  "swapReceiver": "0xAd4e8522974f533757cd130Eb45426f5d8673486",
+  "pairBlock": 122279126,
+  "pair": "0xc9775cA7Bf459F64cf7a3f3eface55145E769aeF",
+  "verified": true,
+  "receiverVerified": true,
+  "supplyBlock": 122279223,
+  "renounceBlock": 122279228,
+  "ownerBlock": 122279233,
+  "completedAt": "2026-09-16T19:40:53.535Z"
+}

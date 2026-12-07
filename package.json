@@ -1,0 +1,22 @@
+{
+  "name": "bubx-token",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BUBX (Albubux Power) BEP-20 token — dynamic liquidity-based sell tax, auto-liquidity, holding points",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:unit": "hardhat test test/BUBXToken.test.js",
+    "test:fork": "hardhat test test/integration/PancakeSwapFork.test.js",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network bscTestnet",
+    "deploy:mainnet": "hardhat run scripts/deploy.js --network bsc"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}

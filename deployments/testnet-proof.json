@@ -1,0 +1,1140 @@
+{
+  "token": "0x029B97c5F5500B178DdE78f5859acF7003AbDFaf",
+  "pair": "0x38409d9B3426C87CFb18a7Dc2bC50B2757a3746E",
+  "wallets": [
+    {
+      "role": "T1",
+      "address": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "tbnb": "0.004",
+      "fundTx": "0xbebe350a67d6c80aa5159a2c82eff9785d153e807a8d11de3b57b7c0e7c70a32"
+    },
+    {
+      "role": "T2",
+      "address": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "tbnb": "0.004",
+      "fundTx": "0x6f0180a273889285a42bb8163fff55e9e33038567c4410a16901e51c1441fcc7"
+    },
+    {
+      "role": "P2",
+      "address": "0x32025F523B6d646D689AC96C59685123A66e0971",
+      "tbnb": "0.002",
+      "fundTx": "0xd69a13a61e893218a1aaa90e5942854075997ecfc9e1788f49b866568ec17ca7"
+    },
+    {
+      "role": "P3",
+      "address": "0x2B513dE4eE0320cfe75E8D43d8a23f608F72AFF7",
+      "tbnb": "0.0015",
+      "fundTx": "0x65a1c06ea4be356387c9e024441c10f5574eac9e2f5afbbac4a55aa3dd54d56f"
+    },
+    {
+      "role": "L",
+      "address": "0x390d7ba0e0a2750fccd8015881080D9164755851",
+      "tbnb": "0.002",
+      "fundTx": "0x4bfa9957aff8c830bce4bff7b71b2f5bdbaf189ad5992d95e856e571f837b197"
+    },
+    {
+      "role": "LP",
+      "address": "0xfd58570942d63200ba3BBf089e7099915D7Fd41b",
+      "tbnb": "0.003",
+      "fundTx": "0x1cda0077ecea9411d9f5a477ef53864c35c30173c1f44b78f3f07e36b11fd88e"
+    },
+    {
+      "role": "A",
+      "address": "0x2823be23002479753d14F7D76d48d8cec27AD467",
+      "tbnb": "0.003",
+      "fundTx": "0xde8fc3a70ed6b4d2d707ea538a9895508beca82a20ad9b4d5424d96347027a3d"
+    },
+    {
+      "role": "R",
+      "address": "0x1615A95cA6cB3B305Ecf20aAc2Bd3193fa0a7126",
+      "tbnb": "0.004",
+      "fundTx": "0x84be328206e926625100b8f447b077d1de28baed5f8e8dac885aa94de7d439c8"
+    },
+    {
+      "role": "O",
+      "address": "0x4Ae6f6C9FE816Dabe350b65561e2126B89498302",
+      "tbnb": "0.001",
+      "fundTx": "0x8c9eabe88b6f56bd2fcaa701c598376cac25aa000ded7dbd375e54c023daed44"
+    },
+    {
+      "role": "P1",
+      "address": "0x96a4560391a733caf76Ace5bec67DbDB36C71A4D",
+      "tbnb": "0",
+      "fundTx": null
+    },
+    {
+      "role": "P2b",
+      "address": "0xfDcc1f1C949edeeB6079ee2367f530C893643468",
+      "tbnb": "0",
+      "fundTx": null
+    }
+  ],
+  "checks": [
+    {
+      "section": "Buy, sell and transfer (multiple wallets)",
+      "name": "wallet transfer delivers the exact amount (0% tax)",
+      "pass": true,
+      "detail": "100,000 BUBXP",
+      "txs": [
+        "0x314463ad876c03d678e02cf7b3de3f2d47e30b4c750ad195e8b547a17c8540ae"
+      ]
+    },
+    {
+      "section": "Buy, sell and transfer (multiple wallets)",
+      "name": "auto-liquidity fires on an ordinary wallet transfer",
+      "pass": true,
+      "detail": "12,576.6785 BUBXP of collected tax converted inside the transfer",
+      "txs": [
+        "0x314463ad876c03d678e02cf7b3de3f2d47e30b4c750ad195e8b547a17c8540ae"
+      ]
+    },
+    {
+      "section": "Buy, sell and transfer (multiple wallets)",
+      "name": "partial sell charged the exact tier in force",
+      "pass": true,
+      "detail": "4% = 2,000 BUBXP",
+      "txs": [
+        "0x04f1cdea0425ce04b73c48c1dd3fb43ac32f60c81122823dc780913990160aca"
+      ]
+    },
+    {
+      "section": "Buy, sell and transfer (multiple wallets)",
+      "name": "T1 BUY: received the full quoted amount, 0% tax",
+      "pass": true,
+      "detail": "386,634.8863 BUBXP for 800 USDT",
+      "txs": [
+        "0x77c1d53beb7d7466d28c2ed2cafffc257603fdaa1c2759230a6fa889e5d8402d"
+      ]
+    },
+    {
+      "section": "Buy, sell and transfer (multiple wallets)",
+      "name": "T2 BUY: received the full quoted amount, 0% tax",
+      "pass": true,
+      "detail": "226,873.4155 BUBXP for 500 USDT",
+      "txs": [
+        "0xbd1778f317871f429769ed1a5e94314a89b8cce0df18cb7155bec04dc85f145f"
+      ]
+    },
+    {
+      "section": "Buy, sell and transfer (multiple wallets)",
+      "name": "T1 SELL: exactly the 4% tier in force",
+      "pass": true,
+      "detail": "tax 2,000, to pool 48,000",
+      "txs": [
+        "0xdd707bca10b41ac27ec09cf02c96e6c3d030f535e58445f733e1e4b300e3ceea"
+      ]
+    },
+    {
+      "section": "Buy, sell and transfer (multiple wallets)",
+      "name": "T2 SELL: exactly the 4% tier in force",
+      "pass": true,
+      "detail": "tax 2,000, to pool 48,000",
+      "txs": [
+        "0xf2b616a99b9cfa152047d097afe697303267a6a548fed61e216bbde904a7a038"
+      ]
+    },
+    {
+      "section": "Buy, sell and transfer (multiple wallets)",
+      "name": "T2 wallet-to-wallet transfer: exact amount, 0% tax",
+      "pass": true,
+      "detail": "",
+      "txs": [
+        "0x56ecc1bcbe962aa82f6517e887a4bcaad5225441e003ff46d16058c35742a281"
+      ]
+    },
+    {
+      "section": "Launchpad exemption",
+      "name": "exempted launchpad moves tokens into the pair untaxed",
+      "pass": true,
+      "detail": "20,000 BUBXP reached the pool in full",
+      "txs": [
+        "0xa4bd85dacc248338890dbd894dfceedd3ffa4ef8d9419426a7cf7211a1034d00",
+        "0x34f755343426f5242a0f8af965b409b4ca1d4b32536a29c34034d18b534a697d"
+      ]
+    },
+    {
+      "section": "Launchpad exemption",
+      "name": "after removal the same wallet pays the normal tier",
+      "pass": true,
+      "detail": "4% = 800 BUBXP",
+      "txs": [
+        "0x10afcf8bc6560f0f699c44edca541c9bd8c5e257552cd8b307172359de4f2e00",
+        "0x985b54d3f276d21f26c9dc5e8a4193b9e86cb9b363d33f3340aa87082c7e60b6"
+      ]
+    },
+    {
+      "section": "Exempt list cap (maximum 5)",
+      "name": "five exempt addresses accepted and publicly listed",
+      "pass": true,
+      "detail": "5 listed",
+      "txs": [
+        "0x1a06b1535f9e7bf8a615d647a5cb22d9546f83ae9e6a7c2673532a350bc8f8ab",
+        "0xbf87735b3f747eab5597f73109db78c4bbfe8c4eaa668fe59ae2dbe072e38fc3",
+        "0x6023ba77a0143cbece1f60bbcafe4d51254053708cf81cc8ae4d6ef725ad7b71",
+        "0xeb972c700bc1e4b68a9de01a298437653517f67760d4f661f2a7fb87e6e3f10a",
+        "0x0061c63358048b9ca8ed578a88795a85e4f861319ebfc57df1215ad63ff31acf"
+      ]
+    },
+    {
+      "section": "Exempt list cap (maximum 5)",
+      "name": "a 6th exempt address is refused",
+      "pass": true,
+      "detail": "reverted on-chain: \"exempt list full\"",
+      "txs": [
+        "0xfbe4f05206612094cb0d77ea1d9c6d8051bd14af01bcf62f6d783088e07e71b5"
+      ]
+    },
+    {
+      "section": "Exempt list cap (maximum 5)",
+      "name": "all five removed again",
+      "pass": true,
+      "detail": "",
+      "txs": [
+        "0x3e25710bd5f9f67dc441fd20665cced30876af2f1235fe855ac893aa2c318e09"
+      ]
+    },
+    {
+      "section": "Access control — non-owner is refused",
+      "name": "stranger cannot exempt itself",
+      "pass": true,
+      "detail": "reverted on-chain: \"OwnableUnauthorizedAccount\"",
+      "txs": [
+        "0x92e87f22c4c2a0bbc9b6d0c8a479f5814cf44283f03a3926fb26246781f11ff9"
+      ]
+    },
+    {
+      "section": "Access control — non-owner is refused",
+      "name": "stranger cannot change the swap threshold",
+      "pass": true,
+      "detail": "reverted on-chain: \"OwnableUnauthorizedAccount\"",
+      "txs": [
+        "0xe8a54468631a21112ea54cc2a041be5932370a5b92150b44ffd19f6f303581c4"
+      ]
+    },
+    {
+      "section": "Access control — non-owner is refused",
+      "name": "stranger cannot lock exemptions",
+      "pass": true,
+      "detail": "reverted on-chain: \"OwnableUnauthorizedAccount\"",
+      "txs": [
+        "0xa55506bc2e329e206eeeaedb8ff1acae0160f296fa8f38228e2ef5877dffcd1d"
+      ]
+    },
+    {
+      "section": "Access control — non-owner is refused",
+      "name": "stranger cannot take ownership",
+      "pass": true,
+      "detail": "reverted on-chain: \"OwnableUnauthorizedAccount\"",
+      "txs": [
+        "0x06ae51aecf617da97977e10e4eb31fd84f782b81bd99a389c2cb8f0ae01e9e22"
+      ]
+    },
+    {
+      "section": "Access control — non-owner is refused",
+      "name": "stranger cannot renounce ownership",
+      "pass": true,
+      "detail": "reverted on-chain: \"OwnableUnauthorizedAccount\"",
+      "txs": [
+        "0xcc94133f1dcaf4a7b4c1abb8d771e51c8a5d9263b28a55c5a6418685e1cfcee0"
+      ]
+    },
+    {
+      "section": "Access control — non-owner is refused",
+      "name": "stranger cannot re-wire the pair",
+      "pass": true,
+      "detail": "reverted on-chain: \"OwnableUnauthorizedAccount\"",
+      "txs": [
+        "0x402f77ed08ce0f0dc325fe4d59408e97b2195f09f37c04d69996e2c4121f7395"
+      ]
+    },
+    {
+      "section": "Owner guard rails — even the owner is refused",
+      "name": "owner cannot strip the contract's own exemption",
+      "pass": true,
+      "detail": "reverted on-chain: \"contract exemption is permanent\"",
+      "txs": [
+        "0xa0620d1ba8f43cd2f583ba2be6a3e0d50aad9272a24f168b1ea6e65a24d01bf2"
+      ]
+    },
+    {
+      "section": "Owner guard rails — even the owner is refused",
+      "name": "owner cannot re-grant the deployer exemption",
+      "pass": true,
+      "detail": "reverted on-chain: \"use renounceDeployerTaxExemption\"",
+      "txs": [
+        "0x1638b7a6881a84e4b2216bb0209f55c85bfbed6a60fb3e56d4d89cc332379752"
+      ]
+    },
+    {
+      "section": "Owner guard rails — even the owner is refused",
+      "name": "owner cannot set a zero swap threshold",
+      "pass": true,
+      "detail": "reverted on-chain: \"threshold zero\"",
+      "txs": [
+        "0x59612b568d1c7b748973db9f6fecb5196a23f5a645edf4ca97d8fcbe45e1bf61"
+      ]
+    },
+    {
+      "section": "Owner guard rails — even the owner is refused",
+      "name": "owner cannot set the threshold above 1% of supply",
+      "pass": true,
+      "detail": "reverted on-chain: \"threshold too large\"",
+      "txs": [
+        "0x6950d9f420e6651ec1917f1ac0ebcc2f854429c723277762a6f482981fd4ae91"
+      ]
+    },
+    {
+      "section": "Owner guard rails — even the owner is refused",
+      "name": "owner cannot re-run pair wiring",
+      "pass": true,
+      "detail": "reverted on-chain: \"pair already initialized\"",
+      "txs": [
+        "0x39afd5793aaccc6294d893faf03563f326e870c21bdcc1657db80e43d946834a"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "exempted liquidity provider added liquidity untaxed",
+      "pass": true,
+      "detail": "20,133,356.1419 BUBXP into the pool",
+      "txs": [
+        "0x26c6d551e195d355905889b4e8a599999ae719f96fddaf06a87312194a5d83c1",
+        "0xfc0e8fa2b779a76c3c550f9f5681727d160ee5600c0b45b4408923a4fb296bb5"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "MANIPULATION RESISTANCE: a sell right after a liquidity jump still pays the committed tier",
+      "pass": true,
+      "detail": "pool is now $130,000 but tax stayed 4% until the next checkpoint",
+      "txs": [
+        "0xfc0e8fa2b779a76c3c550f9f5681727d160ee5600c0b45b4408923a4fb296bb5",
+        "0xb58ea5ad3f7cfd181cfa0dda774c96dda222ab5571201861f775f4470d2c927f"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "anyone can commit the checkpoint",
+      "pass": true,
+      "detail": "committed $129,916.2044",
+      "txs": [
+        "0x2b22fff0537d610728264a67be7b8f90e732d25569ffe947149f427832faad23"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "LIQUIDITY UP → TAX DOWN",
+      "pass": true,
+      "detail": "4% → 2% at $129,916.2044",
+      "txs": [
+        "0x2b22fff0537d610728264a67be7b8f90e732d25569ffe947149f427832faad23"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "sell charged exactly the new 2% tier",
+      "pass": true,
+      "detail": "tax 400 BUBXP",
+      "txs": [
+        "0x35e9a419e61c212d4987299262467d8bd21af2d2d0760a5d30f40d6c52c11bf4"
+      ]
+    },
+    {
+      "section": "Holding points — exact on-chain math",
+      "name": "P1 points match balance × time exactly",
+      "pass": true,
+      "detail": "0.674769 points for 100,000 BUBXP over 9.7 min",
+      "txs": [
+        "0x314463ad876c03d678e02cf7b3de3f2d47e30b4c750ad195e8b547a17c8540ae"
+      ]
+    },
+    {
+      "section": "Holding points — exact on-chain math",
+      "name": "P2 points exact across its split",
+      "pass": true,
+      "detail": "0.338542 points",
+      "txs": [
+        "0x1f66e69b933595e17d5b37cc45aaa65180009cfe083c99727d636101dc63c635",
+        "0x7c0034adb5f9c5380645b90102a86e098c80631d745e4a64ad9bfdf4923d2924"
+      ]
+    },
+    {
+      "section": "Holding points — exact on-chain math",
+      "name": "P2b points exact from the moment it received",
+      "pass": true,
+      "detail": "0.331597 points",
+      "txs": [
+        "0x7c0034adb5f9c5380645b90102a86e098c80631d745e4a64ad9bfdf4923d2924"
+      ]
+    },
+    {
+      "section": "Holding points — exact on-chain math",
+      "name": "SPLITTING A BALANCE CREATES NO EXTRA POINTS",
+      "pass": true,
+      "detail": "P2 + P2b = 0.670139 vs one wallet holding it all = 0.670139",
+      "txs": [
+        "0x7c0034adb5f9c5380645b90102a86e098c80631d745e4a64ad9bfdf4923d2924"
+      ]
+    },
+    {
+      "section": "Holding points — exact on-chain math",
+      "name": "partial seller accrues on the remainder only",
+      "pass": true,
+      "detail": "0.337963 points",
+      "txs": [
+        "0x04f1cdea0425ce04b73c48c1dd3fb43ac32f60c81122823dc780913990160aca"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "MANIPULATION RESISTANCE: a sell right after a liquidity drop still pays the committed tier",
+      "pass": true,
+      "detail": "pool fell to $20,000 but tax stayed 2% until the next checkpoint",
+      "txs": [
+        "0x3798d965ad17d21d58d2d0ebc84bc20db1d1026cc96855fa9d950783f7ec0f91",
+        "0xa7548e5904f5394c7e6f1eed926b3fdd587fec70c38e92197f4db6c996366bf1"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "LIQUIDITY DOWN → TAX UP",
+      "pass": true,
+      "detail": "2% → 5% at $19,914.9893",
+      "txs": [
+        "0x0e37d6eb1cded3a7a0e4527cb66eeb7313aaf61c4c83c7d33be0fc924f920eaa"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "tax never exceeds the 5% ceiling",
+      "pass": true,
+      "detail": "5%",
+      "txs": [
+        "0x0e37d6eb1cded3a7a0e4527cb66eeb7313aaf61c4c83c7d33be0fc924f920eaa"
+      ]
+    },
+    {
+      "section": "Tax tier moves with liquidity (live chain)",
+      "name": "sell charged exactly the raised 5% tier",
+      "pass": true,
+      "detail": "tax 2,000 BUBXP",
+      "txs": [
+        "0xef81eb1747007306eb4e055eeac43d6671bc2b5fe6274fa532040725b3b9ac35"
+      ]
+    },
+    {
+      "section": "Auto-liquidity",
+      "name": "any wallet can convert collected tax into liquidity",
+      "pass": true,
+      "detail": "2,199.17 BUBXP + 4.6764 USDT added",
+      "txs": [
+        "0xcdb69ab473d2de28783e818f1716eb7e24acfac5c8016852bd466bee994cb5d8"
+      ]
+    },
+    {
+      "section": "Auto-liquidity",
+      "name": "LP tokens burned to 0x…dEaD — unwithdrawable by anyone",
+      "pass": true,
+      "detail": "+101.3969 LP",
+      "txs": [
+        "0xcdb69ab473d2de28783e818f1716eb7e24acfac5c8016852bd466bee994cb5d8"
+      ]
+    },
+    {
+      "section": "Auto-liquidity",
+      "name": "no USDT left parked in the swap receiver",
+      "pass": true,
+      "detail": "",
+      "txs": [
+        "0xcdb69ab473d2de28783e818f1716eb7e24acfac5c8016852bd466bee994cb5d8"
+      ]
+    },
+    {
+      "section": "Ownership (single-step)",
+      "name": "ownership moves in one transaction",
+      "pass": true,
+      "detail": "owner is now 0x4Ae6f6C9FE816Dabe350b65561e2126B89498302",
+      "txs": [
+        "0x8c655dcd8f529cc30bbdbaa6ac4273974b71afcebe874eb1e33a72a930922791"
+      ]
+    },
+    {
+      "section": "Ownership (single-step)",
+      "name": "previous owner is locked out immediately",
+      "pass": true,
+      "detail": "reverted on-chain: \"OwnableUnauthorizedAccount\"",
+      "txs": [
+        "0x34af9606be9737f4ed5cb7e84ea4403c51af99197eba790e7b2c53334d0564ab"
+      ]
+    },
+    {
+      "section": "Ownership (single-step)",
+      "name": "new owner can act, and can hand ownership on",
+      "pass": true,
+      "detail": "",
+      "txs": [
+        "0x27876cc1b3926cd98bcc3c4ff217c7ad4cd2d66ce19e0f164d0d5e6853b585da",
+        "0x08a8564a0d9c5e31cebde4ea301bea20577dcdab6c43cd785b2c0ac65a8ed159"
+      ]
+    },
+    {
+      "section": "Exits and final state",
+      "name": "T1 can always sell 100% of their balance",
+      "pass": true,
+      "detail": "296,634.8863 BUBXP",
+      "txs": [
+        "0x422b1c2c27a04e78e2b7747777d48ac99cb721d118353406c9bc4ab1bac0000a"
+      ]
+    },
+    {
+      "section": "Exits and final state",
+      "name": "T2 can always sell 100% of their balance",
+      "pass": true,
+      "detail": "115,873.4155 BUBXP",
+      "txs": [
+        "0x32d890b1b57db1338e7dd153ada2193740c3577963dbcf505c08006a251ae525"
+      ]
+    },
+    {
+      "section": "Exits and final state",
+      "name": "P3 can always sell 100% of their balance",
+      "pass": true,
+      "detail": "50,000 BUBXP",
+      "txs": [
+        "0xe9ece59b813161910b30aa318d8e25434d09bf721d70457c0dcf55505f8f1eea"
+      ]
+    },
+    {
+      "section": "Exits and final state",
+      "name": "total supply unchanged — no mint anywhere",
+      "pass": true,
+      "detail": "1,000,000,000 BUBXP",
+      "txs": []
+    },
+    {
+      "section": "Exits and final state",
+      "name": "exempt list left empty",
+      "pass": true,
+      "detail": "",
+      "txs": []
+    },
+    {
+      "section": "Exits and final state",
+      "name": "contract's own exemption intact",
+      "pass": true,
+      "detail": "",
+      "txs": []
+    }
+  ],
+  "txlog": [
+    {
+      "label": "fund T1",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xbebe350a67d6c80aa5159a2c82eff9785d153e807a8d11de3b57b7c0e7c70a32",
+      "status": 1,
+      "block": 130206467
+    },
+    {
+      "label": "fund T2",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x6f0180a273889285a42bb8163fff55e9e33038567c4410a16901e51c1441fcc7",
+      "status": 1,
+      "block": 130206474
+    },
+    {
+      "label": "fund P2",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xd69a13a61e893218a1aaa90e5942854075997ecfc9e1788f49b866568ec17ca7",
+      "status": 1,
+      "block": 130206480
+    },
+    {
+      "label": "fund P3",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x65a1c06ea4be356387c9e024441c10f5574eac9e2f5afbbac4a55aa3dd54d56f",
+      "status": 1,
+      "block": 130206486
+    },
+    {
+      "label": "fund L",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x4bfa9957aff8c830bce4bff7b71b2f5bdbaf189ad5992d95e856e571f837b197",
+      "status": 1,
+      "block": 130206492
+    },
+    {
+      "label": "fund LP",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x1cda0077ecea9411d9f5a477ef53864c35c30173c1f44b78f3f07e36b11fd88e",
+      "status": 1,
+      "block": 130206499
+    },
+    {
+      "label": "fund A",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xde8fc3a70ed6b4d2d707ea538a9895508beca82a20ad9b4d5424d96347027a3d",
+      "status": 1,
+      "block": 130206504
+    },
+    {
+      "label": "fund R",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x84be328206e926625100b8f447b077d1de28baed5f8e8dac885aa94de7d439c8",
+      "status": 1,
+      "block": 130206510
+    },
+    {
+      "label": "fund O",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x8c9eabe88b6f56bd2fcaa701c598376cac25aa000ded7dbd375e54c023daed44",
+      "status": 1,
+      "block": 130206516
+    },
+    {
+      "label": "deployer → P1 (100,000)",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x314463ad876c03d678e02cf7b3de3f2d47e30b4c750ad195e8b547a17c8540ae",
+      "status": 1,
+      "block": 130206528
+    },
+    {
+      "label": "deployer → P2 (100,000)",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x1f66e69b933595e17d5b37cc45aaa65180009cfe083c99727d636101dc63c635",
+      "status": 1,
+      "block": 130206536
+    },
+    {
+      "label": "deployer → P3 (100,000)",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x1f8c1f11d7b5b6b30d6ed47018dc35c7a9d6af0e270c20d212ce88c7323ea35b",
+      "status": 1,
+      "block": 130206542
+    },
+    {
+      "label": "P2 → P2b (50,000) — splitting a balance",
+      "from": "0x32025F523B6d646D689AC96C59685123A66e0971",
+      "hash": "0x7c0034adb5f9c5380645b90102a86e098c80631d745e4a64ad9bfdf4923d2924",
+      "status": 1,
+      "block": 130206549
+    },
+    {
+      "label": "P3 partial sell (50,000 of 100,000): approve",
+      "from": "0x2B513dE4eE0320cfe75E8D43d8a23f608F72AFF7",
+      "hash": "0x2f77744e17586f8983a01a5e907f10da34b14d83ec2534b9b25221f4e669cd46",
+      "status": 1,
+      "block": 130206555
+    },
+    {
+      "label": "P3 partial sell (50,000 of 100,000)",
+      "from": "0x2B513dE4eE0320cfe75E8D43d8a23f608F72AFF7",
+      "hash": "0x04f1cdea0425ce04b73c48c1dd3fb43ac32f60c81122823dc780913990160aca",
+      "status": 1,
+      "block": 130206561
+    },
+    {
+      "label": "mint test USDT",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0x806197671f126107217c2e31c2f923511e8cc213c0fabd5b0161e38fb50d639f",
+      "status": 1,
+      "block": 130206568
+    },
+    {
+      "label": "T1 buys with 800 USDT: approve",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0x8cb621ba909070251ea626fd6956ac9e7a93819c00da77165392e7da3c125e94",
+      "status": 1,
+      "block": 130206574
+    },
+    {
+      "label": "T1 buys with 800 USDT",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0x77c1d53beb7d7466d28c2ed2cafffc257603fdaa1c2759230a6fa889e5d8402d",
+      "status": 1,
+      "block": 130206580
+    },
+    {
+      "label": "mint test USDT",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0x58f7a7dfd92acb6f3a894ae1d755f32c2aa5b17f0e65e42c466bd87c249603df",
+      "status": 1,
+      "block": 130206587
+    },
+    {
+      "label": "T2 buys with 500 USDT: approve",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0xe50619ab2c7b2a3f22e46d75f702502d2af0fe83996bf455a49d7b46bd7dc0d7",
+      "status": 1,
+      "block": 130206600
+    },
+    {
+      "label": "T2 buys with 500 USDT",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0xbd1778f317871f429769ed1a5e94314a89b8cce0df18cb7155bec04dc85f145f",
+      "status": 1,
+      "block": 130206606
+    },
+    {
+      "label": "T1 sells 50,000: approve",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0x000ed11488e999d94d5a60c69c4fc8f88eedb43ec4fa14ed3dc7e5ce26202092",
+      "status": 1,
+      "block": 130206612
+    },
+    {
+      "label": "T1 sells 50,000",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0xdd707bca10b41ac27ec09cf02c96e6c3d030f535e58445f733e1e4b300e3ceea",
+      "status": 1,
+      "block": 130206619
+    },
+    {
+      "label": "T2 sells 50,000: approve",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0x7b68f9e64ad24eabb51cb185c2457cf9cfc8e27d8a1606f22ce122f9f48bc908",
+      "status": 1,
+      "block": 130206626
+    },
+    {
+      "label": "T2 sells 50,000",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0xf2b616a99b9cfa152047d097afe697303267a6a548fed61e216bbde904a7a038",
+      "status": 1,
+      "block": 130206632
+    },
+    {
+      "label": "T2 → bystander (1,000)",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0x56ecc1bcbe962aa82f6517e887a4bcaad5225441e003ff46d16058c35742a281",
+      "status": 1,
+      "block": 130206638
+    },
+    {
+      "label": "deployer → L (50,000)",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xbadf87a07245df5ea8eea807240b875b88919fbc6dbe44ff0d58a7485a13c83a",
+      "status": 1,
+      "block": 130206645
+    },
+    {
+      "label": "owner exempts L (simulated launchpad)",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xa4bd85dacc248338890dbd894dfceedd3ffa4ef8d9419426a7cf7211a1034d00",
+      "status": 1,
+      "block": 130206651
+    },
+    {
+      "label": "L sells 20,000 while exempt: approve",
+      "from": "0x390d7ba0e0a2750fccd8015881080D9164755851",
+      "hash": "0x58f17806dc5770cb7222b5346516565ac38793113ce8b4a94250698d0bbcd848",
+      "status": 1,
+      "block": 130206658
+    },
+    {
+      "label": "L sells 20,000 while exempt",
+      "from": "0x390d7ba0e0a2750fccd8015881080D9164755851",
+      "hash": "0x34f755343426f5242a0f8af965b409b4ca1d4b32536a29c34034d18b534a697d",
+      "status": 1,
+      "block": 130206672
+    },
+    {
+      "label": "owner removes L's exemption",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x10afcf8bc6560f0f699c44edca541c9bd8c5e257552cd8b307172359de4f2e00",
+      "status": 1,
+      "block": 130206676
+    },
+    {
+      "label": "L sells 20,000 after removal: approve",
+      "from": "0x390d7ba0e0a2750fccd8015881080D9164755851",
+      "hash": "0xb6924c4c371cb5158e0cb8829360ae51fb1d0ebf5acdbe073b6058a3427c34ca",
+      "status": 1,
+      "block": 130206683
+    },
+    {
+      "label": "L sells 20,000 after removal",
+      "from": "0x390d7ba0e0a2750fccd8015881080D9164755851",
+      "hash": "0x985b54d3f276d21f26c9dc5e8a4193b9e86cb9b363d33f3340aa87082c7e60b6",
+      "status": 1,
+      "block": 130206689
+    },
+    {
+      "label": "exempt address 1/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x1a06b1535f9e7bf8a615d647a5cb22d9546f83ae9e6a7c2673532a350bc8f8ab",
+      "status": 1,
+      "block": 130206696
+    },
+    {
+      "label": "exempt address 2/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xbf87735b3f747eab5597f73109db78c4bbfe8c4eaa668fe59ae2dbe072e38fc3",
+      "status": 1,
+      "block": 130206702
+    },
+    {
+      "label": "exempt address 3/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x6023ba77a0143cbece1f60bbcafe4d51254053708cf81cc8ae4d6ef725ad7b71",
+      "status": 1,
+      "block": 130206708
+    },
+    {
+      "label": "exempt address 4/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xeb972c700bc1e4b68a9de01a298437653517f67760d4f661f2a7fb87e6e3f10a",
+      "status": 1,
+      "block": 130206714
+    },
+    {
+      "label": "exempt address 5/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x0061c63358048b9ca8ed578a88795a85e4f861319ebfc57df1215ad63ff31acf",
+      "status": 1,
+      "block": 130206721
+    },
+    {
+      "label": "a 6th exempt address is refused",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xfbe4f05206612094cb0d77ea1d9c6d8051bd14af01bcf62f6d783088e07e71b5",
+      "status": 0,
+      "block": 130206729
+    },
+    {
+      "label": "remove exempt 1/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xa4110a7b7e394c4bf5c003550f3e7f7b96710c6a8eb73c4f4b96a260ff7ba4a3",
+      "status": 1,
+      "block": 130206735
+    },
+    {
+      "label": "remove exempt 2/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x1cecaf7b454877da7ba28235c5e859e13a6e381c6ced6002e6b42a02f9c00894",
+      "status": 1,
+      "block": 130206744
+    },
+    {
+      "label": "remove exempt 3/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x2ed23d73e0b4cd1b20b1917a76af1150c93ad6005a5164e50d19c854c7d21625",
+      "status": 1,
+      "block": 130206747
+    },
+    {
+      "label": "remove exempt 4/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x6c28143fab98f1c5dead10229873588ab020a018a572dfeddc1c97b953ed65f1",
+      "status": 1,
+      "block": 130206753
+    },
+    {
+      "label": "remove exempt 5/5",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x3e25710bd5f9f67dc441fd20665cced30876af2f1235fe855ac893aa2c318e09",
+      "status": 1,
+      "block": 130206759
+    },
+    {
+      "label": "stranger cannot exempt itself",
+      "from": "0x2823be23002479753d14F7D76d48d8cec27AD467",
+      "hash": "0x92e87f22c4c2a0bbc9b6d0c8a479f5814cf44283f03a3926fb26246781f11ff9",
+      "status": 0,
+      "block": 130206768
+    },
+    {
+      "label": "stranger cannot change the swap threshold",
+      "from": "0x2823be23002479753d14F7D76d48d8cec27AD467",
+      "hash": "0xe8a54468631a21112ea54cc2a041be5932370a5b92150b44ffd19f6f303581c4",
+      "status": 0,
+      "block": 130206774
+    },
+    {
+      "label": "stranger cannot lock exemptions",
+      "from": "0x2823be23002479753d14F7D76d48d8cec27AD467",
+      "hash": "0xa55506bc2e329e206eeeaedb8ff1acae0160f296fa8f38228e2ef5877dffcd1d",
+      "status": 0,
+      "block": 130206781
+    },
+    {
+      "label": "stranger cannot take ownership",
+      "from": "0x2823be23002479753d14F7D76d48d8cec27AD467",
+      "hash": "0x06ae51aecf617da97977e10e4eb31fd84f782b81bd99a389c2cb8f0ae01e9e22",
+      "status": 0,
+      "block": 130206788
+    },
+    {
+      "label": "stranger cannot renounce ownership",
+      "from": "0x2823be23002479753d14F7D76d48d8cec27AD467",
+      "hash": "0xcc94133f1dcaf4a7b4c1abb8d771e51c8a5d9263b28a55c5a6418685e1cfcee0",
+      "status": 0,
+      "block": 130206794
+    },
+    {
+      "label": "stranger cannot re-wire the pair",
+      "from": "0x2823be23002479753d14F7D76d48d8cec27AD467",
+      "hash": "0x402f77ed08ce0f0dc325fe4d59408e97b2195f09f37c04d69996e2c4121f7395",
+      "status": 0,
+      "block": 130206801
+    },
+    {
+      "label": "owner cannot strip the contract's own exemption",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xa0620d1ba8f43cd2f583ba2be6a3e0d50aad9272a24f168b1ea6e65a24d01bf2",
+      "status": 0,
+      "block": 130206816
+    },
+    {
+      "label": "owner cannot re-grant the deployer exemption",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x1638b7a6881a84e4b2216bb0209f55c85bfbed6a60fb3e56d4d89cc332379752",
+      "status": 0,
+      "block": 130206821
+    },
+    {
+      "label": "owner cannot set a zero swap threshold",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x59612b568d1c7b748973db9f6fecb5196a23f5a645edf4ca97d8fcbe45e1bf61",
+      "status": 0,
+      "block": 130206827
+    },
+    {
+      "label": "owner cannot set the threshold above 1% of supply",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x6950d9f420e6651ec1917f1ac0ebcc2f854429c723277762a6f482981fd4ae91",
+      "status": 0,
+      "block": 130206834
+    },
+    {
+      "label": "owner cannot re-run pair wiring",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x39afd5793aaccc6294d893faf03563f326e870c21bdcc1657db80e43d946834a",
+      "status": 0,
+      "block": 130206841
+    },
+    {
+      "label": "owner exempts the liquidity provider",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x26c6d551e195d355905889b4e8a599999ae719f96fddaf06a87312194a5d83c1",
+      "status": 1,
+      "block": 130206848
+    },
+    {
+      "label": "deployer → LP provider",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0xbbfa3d4ca40f10ee33d61555c05ae7e72141a2ffc3be05d7678576074bac291a",
+      "status": 1,
+      "block": 130206854
+    },
+    {
+      "label": "mint test USDT",
+      "from": "0xfd58570942d63200ba3BBf089e7099915D7Fd41b",
+      "hash": "0xca2e8470355b01bdc543cc611c6f91bc0d1eee086e9871bd36a3b178f9689f74",
+      "status": 1,
+      "block": 130206861
+    },
+    {
+      "label": "LP approve BUBXP",
+      "from": "0xfd58570942d63200ba3BBf089e7099915D7Fd41b",
+      "hash": "0x152d7478d1f78f52bcaabee203e9f73d942993a0d43aa210ee2263c455de827b",
+      "status": 1,
+      "block": 130206868
+    },
+    {
+      "label": "LP approve USDT",
+      "from": "0xfd58570942d63200ba3BBf089e7099915D7Fd41b",
+      "hash": "0x8705467af89cd479d4008cece52ddb34bd174636d18b6ba3c9b8e90d04540f74",
+      "status": 1,
+      "block": 130206870
+    },
+    {
+      "label": "LP adds liquidity",
+      "from": "0xfd58570942d63200ba3BBf089e7099915D7Fd41b",
+      "hash": "0xfc0e8fa2b779a76c3c550f9f5681727d160ee5600c0b45b4408923a4fb296bb5",
+      "status": 1,
+      "block": 130206876
+    },
+    {
+      "label": "T1 sells 20,000 immediately after the liquidity jump: approve",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0xfdf7261d66adb7f52af44b2afb97c7fefd0a4786988760434c9579bc5e9ba472",
+      "status": 1,
+      "block": 130206888
+    },
+    {
+      "label": "T1 sells 20,000 immediately after the liquidity jump",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0xb58ea5ad3f7cfd181cfa0dda774c96dda222ab5571201861f775f4470d2c927f",
+      "status": 1,
+      "block": 130206894
+    },
+    {
+      "label": "stranger refreshes the checkpoint (permissionless)",
+      "from": "0x1615A95cA6cB3B305Ecf20aAc2Bd3193fa0a7126",
+      "hash": "0x2b22fff0537d610728264a67be7b8f90e732d25569ffe947149f427832faad23",
+      "status": 1,
+      "block": 130207824
+    },
+    {
+      "label": "T2 sells 20,000 at the new tier: approve",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0x39e0764bfccc6a14497aa9d77fe6ba0d9445da88195e492ed0bed9960bc995a5",
+      "status": 1,
+      "block": 130207832
+    },
+    {
+      "label": "T2 sells 20,000 at the new tier",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0x35e9a419e61c212d4987299262467d8bd21af2d2d0760a5d30f40d6c52c11bf4",
+      "status": 1,
+      "block": 130207838
+    },
+    {
+      "label": "LP approve pool tokens",
+      "from": "0xfd58570942d63200ba3BBf089e7099915D7Fd41b",
+      "hash": "0x54103be3a919def3ab44d2e765e6e2561fcf1e2b29812e20b962ed2b7801fa78",
+      "status": 1,
+      "block": 130207851
+    },
+    {
+      "label": "LP removes its liquidity",
+      "from": "0xfd58570942d63200ba3BBf089e7099915D7Fd41b",
+      "hash": "0x55654120830fd704e90ef8873c06df0d41414ec18224fe1579da7233481043de",
+      "status": 1,
+      "block": 130207857
+    },
+    {
+      "label": "deployer approve pool tokens",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x1180c94f66c16bd631da53cfd563e1d9387aa01139c8dbdf8870bc43c66523ce",
+      "status": 1,
+      "block": 130207866
+    },
+    {
+      "label": "deployer removes liquidity",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x3798d965ad17d21d58d2d0ebc84bc20db1d1026cc96855fa9d950783f7ec0f91",
+      "status": 1,
+      "block": 130207872
+    },
+    {
+      "label": "owner removes the LP provider's exemption",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x9d91af10ae70b4d1a1db1e23c2930e1a2a7801e9539573ae9d11ccbc57c7b620",
+      "status": 1,
+      "block": 130207879
+    },
+    {
+      "label": "T1 sells 20,000 immediately after liquidity drops: approve",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0x37515c3cf0042f6d9b77740df21f66250a63aae552db8e7a1d0d766296219a98",
+      "status": 1,
+      "block": 130207885
+    },
+    {
+      "label": "T1 sells 20,000 immediately after liquidity drops",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0xa7548e5904f5394c7e6f1eed926b3fdd587fec70c38e92197f4db6c996366bf1",
+      "status": 1,
+      "block": 130207896
+    },
+    {
+      "label": "stranger refreshes the checkpoint again",
+      "from": "0x1615A95cA6cB3B305Ecf20aAc2Bd3193fa0a7126",
+      "hash": "0x0e37d6eb1cded3a7a0e4527cb66eeb7313aaf61c4c83c7d33be0fc924f920eaa",
+      "status": 1,
+      "block": 130211934
+    },
+    {
+      "label": "T2 sells 40,000 at the raised tier: approve",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0x25c01eae43e8d88c0e40cc46e7661f898f3c5fff50089daff5519c48602e4bb0",
+      "status": 1,
+      "block": 130211942
+    },
+    {
+      "label": "T2 sells 40,000 at the raised tier",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0xef81eb1747007306eb4e055eeac43d6671bc2b5fe6274fa532040725b3b9ac35",
+      "status": 1,
+      "block": 130211949
+    },
+    {
+      "label": "stranger triggers liquidity conversion (permissionless)",
+      "from": "0x1615A95cA6cB3B305Ecf20aAc2Bd3193fa0a7126",
+      "hash": "0xcdb69ab473d2de28783e818f1716eb7e24acfac5c8016852bd466bee994cb5d8",
+      "status": 1,
+      "block": 130211957
+    },
+    {
+      "label": "owner transfers ownership to wallet O",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x8c655dcd8f529cc30bbdbaa6ac4273974b71afcebe874eb1e33a72a930922791",
+      "status": 1,
+      "block": 130211965
+    },
+    {
+      "label": "previous owner is locked out immediately",
+      "from": "0x2ce66Ba02757373131954D40E66ef01AA081Eb8f",
+      "hash": "0x34af9606be9737f4ed5cb7e84ea4403c51af99197eba790e7b2c53334d0564ab",
+      "status": 0,
+      "block": 130211973
+    },
+    {
+      "label": "new owner uses its power",
+      "from": "0x4Ae6f6C9FE816Dabe350b65561e2126B89498302",
+      "hash": "0x27876cc1b3926cd98bcc3c4ff217c7ad4cd2d66ce19e0f164d0d5e6853b585da",
+      "status": 1,
+      "block": 130211980
+    },
+    {
+      "label": "new owner hands ownership back",
+      "from": "0x4Ae6f6C9FE816Dabe350b65561e2126B89498302",
+      "hash": "0x08a8564a0d9c5e31cebde4ea301bea20577dcdab6c43cd785b2c0ac65a8ed159",
+      "status": 1,
+      "block": 130211986
+    },
+    {
+      "label": "T1 sells entire balance: approve",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0x5fa42ad4d785b04254dc3ad8778752d734f700d3e49eedfc0dd709855e556f3e",
+      "status": 1,
+      "block": 130212000
+    },
+    {
+      "label": "T1 sells entire balance",
+      "from": "0xb0A693633C2A039620D51276d4633Df79a28d9fE",
+      "hash": "0x422b1c2c27a04e78e2b7747777d48ac99cb721d118353406c9bc4ab1bac0000a",
+      "status": 1,
+      "block": 130212014
+    },
+    {
+      "label": "T2 sells entire balance: approve",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0x16e51e1586f3adc1c9756848afe0f0c1827863ca871990779567f2ef56ebe8c6",
+      "status": 1,
+      "block": 130212022
+    },
+    {
+      "label": "T2 sells entire balance",
+      "from": "0x1F05C39438fdbcE912B03187Dd493aF854f7c68e",
+      "hash": "0x32d890b1b57db1338e7dd153ada2193740c3577963dbcf505c08006a251ae525",
+      "status": 1,
+      "block": 130212028
+    },
+    {
+      "label": "P3 sells entire balance: approve",
+      "from": "0x2B513dE4eE0320cfe75E8D43d8a23f608F72AFF7",
+      "hash": "0x3e9a2e28f9f1406f432da362ffaa1a2eb7e2251baff7e21a854017c0e3933163",
+      "status": 1,
+      "block": 130212035
+    },
+    {
+      "label": "P3 sells entire balance",
+      "from": "0x2B513dE4eE0320cfe75E8D43d8a23f608F72AFF7",
+      "hash": "0xe9ece59b813161910b30aa318d8e25434d09bf721d70457c0dcf55505f8f1eea",
+      "status": 1,
+      "block": 130212042
+    }
+  ]
+}

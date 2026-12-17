@@ -15,7 +15,7 @@ time-weighted holding points, traded against USDT on PancakeSwap V2.
 | Token contract (source verified) | [`0xE90AdaB34AD3e494e1391959cb6d18c468f2648C`](https://bscscan.com/address/0xE90AdaB34AD3e494e1391959cb6d18c468f2648C#code) |
 | PancakeSwap BUBXP/USDT pair | [`0xc9775cA7Bf459F64cf7a3f3eface55145E769aeF`](https://bscscan.com/address/0xc9775cA7Bf459F64cf7a3f3eface55145E769aeF) |
 | Swap receiver helper (source verified) | [`0xAd4e8522974f533757cd130Eb45426f5d8673486`](https://bscscan.com/address/0xAd4e8522974f533757cd130Eb45426f5d8673486#code) |
-| Owner | `0x8f1FD9a05bE1291Adb62E4EA1D068c03C057fd16` |
+| Owner | `0xcc73450Bb469394e3c65c2a952694F8530D0628e` |
 | Deployed | 17 September 2026 |
 
 All deployment transactions are listed in [AUDIT-REPORT.md §8](./AUDIT-REPORT.md) and

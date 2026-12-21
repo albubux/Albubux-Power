@@ -3,10 +3,21 @@
 BEP-20 token on BNB Smart Chain with a liquidity-based dynamic sell tax, 100% auto-liquidity and
 time-weighted holding points, traded against USDT on PancakeSwap V2.
 
-- Security review, findings and fixes: [AUDIT-REPORT.md](./AUDIT-REPORT.md)
+- Official independent smart contract security audit: [Block Solutions — Albubux Power (BUBXP)](https://blocksolutions.tech/audits/albubux-power-bubxp)
+- Audit summary, report and PDF links: [AUDIT-REPORT.md](./AUDIT-REPORT.md)
 - Line-by-line changes to the supplied contract: [CHANGES.md](./CHANGES.md)
 - On-chain test proof (BSC Testnet): [TESTNET-PROOF.md](./TESTNET-PROOF.md)
 - Contract source: [contracts/BUBXToken.sol](./contracts/BUBXToken.sol)
+
+## Independent security audit
+
+The Albubux Power (BUBXP) smart contract was audited by **Block Solutions**. The auditor's official project profile reports a final audit date of **17 November 2026** (report v1.0), a security score of **87.88/100 (AA)**, and **21 findings, with no critical or high/major findings**. The profile reports 9 findings addressed and confirms verified deployed bytecode.
+
+- [Official audit profile and findings](https://blocksolutions.tech/audits/albubux-power-bubxp)
+- [Full audit report](https://blocksolutions.tech/audits/albubux-power-bubxp/report)
+- [Download the official audit PDF](https://blocksolutions.tech/Albubux%20Power%20(BUBXP)%20Smart%20Contract%20Security%20Audit.pdf)
+
+The audit is an assessment of the audited contracts, not a guarantee of security. Refer to the auditor's profile for the latest findings, status and scope.
 
 ## Mainnet deployment
 
@@ -18,8 +29,7 @@ time-weighted holding points, traded against USDT on PancakeSwap V2.
 | Owner | `0xcc73450Bb469394e3c65c2a952694F8530D0628e` |
 | Deployed | 17 September 2026 |
 
-All deployment transactions are listed in [AUDIT-REPORT.md §8](./AUDIT-REPORT.md) and
-`deployments/56-launch.json`.
+Deployment transactions and addresses are recorded in [deployments/56-launch.json](./deployments/56-launch.json).
 
 ## Token parameters
 

@@ -1,7 +1,8 @@
-# BUBX — Line-by-line code changes
+# Albubux Power (BUBXP) — Line-by-line code changes
 
-Every change made to the contract you supplied, shown as before → after, with the finding ID
-from [AUDIT-REPORT.md](./AUDIT-REPORT.md) it corresponds to.
+Historical changes made to the supplied contract, shown as before → after, with the original internal review finding IDs. These IDs are retained for traceability and should not be confused with the independent auditor's finding IDs.
+
+The official Block Solutions security audit is available at [Albubux Power (BUBXP) — official audit profile](https://blocksolutions.tech/audits/albubux-power-bubxp). See [AUDIT-REPORT.md](./AUDIT-REPORT.md) for the current audit summary and report links.
 
 Original file: 365 lines. Final deployed file: 637 lines.
 

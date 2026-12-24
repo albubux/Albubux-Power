@@ -1,5 +1,7 @@
 # Albubux Power (BUBXP) — Technical Documentation
 
+![Albubux Power (BUBXP) official logo](https://albubux-power.com/logo.png)
+
 BEP-20 token on BNB Smart Chain with a liquidity-based dynamic sell tax, 100% auto-liquidity and
 time-weighted holding points, with a BUBXP/USDT pair on PancakeSwap V2 (trading has not started yet).
 

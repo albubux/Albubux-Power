@@ -1,7 +1,7 @@
 # Albubux Power (BUBXP) — Technical Documentation
 
 BEP-20 token on BNB Smart Chain with a liquidity-based dynamic sell tax, 100% auto-liquidity and
-time-weighted holding points, traded against USDT on PancakeSwap V2.
+time-weighted holding points, with a BUBXP/USDT pair on PancakeSwap V2 (trading has not started yet).
 
 - Official independent smart contract security audit: [Block Solutions — Albubux Power (BUBXP)](https://blocksolutions.tech/audits/albubux-power-bubxp)
 - Audit summary, report and PDF links: [AUDIT-REPORT.md](./AUDIT-REPORT.md)

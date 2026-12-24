@@ -9,6 +9,12 @@ time-weighted holding points, traded against USDT on PancakeSwap V2.
 - On-chain test proof (BSC Testnet): [TESTNET-PROOF.md](./TESTNET-PROOF.md)
 - Contract source: [contracts/BUBXToken.sol](./contracts/BUBXToken.sol)
 
+## The product behind the token
+
+Albubux is an AI game generator that turns a written idea into a playable 3D browser game. Try it at https://albubux-game.com or play published games at https://albubux-game.com/games.
+
+BUBXP is in presale at https://albubux-presale.com. Purchased tokens have not been distributed yet, so the project's owner wallet holds nearly 100% of the supply until distribution, within 14 days after Round 4 ends.
+
 ## Independent security audit
 
 The Albubux Power (BUBXP) smart contract was audited by **Block Solutions**. The auditor's official project profile reports a final audit date of **17 November 2026** (report v1.0), a security score of **87.88/100 (AA)**, and **21 findings, with no critical or high/major findings**. The profile reports 9 findings addressed and confirms verified deployed bytecode.

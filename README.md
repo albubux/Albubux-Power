@@ -1,186 +1,194 @@
-# Albubux Power (BUBXP) — Technical Documentation
+<div align="center">
 
-![Albubux Power (BUBXP) official logo](https://albubux-power.com/logo.png)
+<img src="https://albubux-power.com/logo.png" alt="Albubux Power logo" width="180" />
 
-BEP-20 token on BNB Smart Chain with a liquidity-based dynamic sell tax, 100% auto-liquidity and
-time-weighted holding points, with a BUBXP/USDT pair on PancakeSwap V2 (trading has not started yet).
+# Albubux Power
+### From imagination to playable games
 
-- Official independent smart contract security audit: [Block Solutions — Albubux Power (BUBXP)](https://blocksolutions.tech/audits/albubux-power-bubxp)
-- Audit summary, report and PDF links: [AUDIT-REPORT.md](./AUDIT-REPORT.md)
-- Line-by-line changes to the supplied contract: [CHANGES.md](./CHANGES.md)
-- On-chain test proof (BSC Testnet): [TESTNET-PROOF.md](./TESTNET-PROOF.md)
-- Contract source: [contracts/BUBXToken.sol](./contracts/BUBXToken.sol)
+**AI Game Generation · 3D Gaming · Creator Economy · Web3**
 
-## The product behind the token
+[![Play Games](https://img.shields.io/badge/PLAY_GAMES-8B5CF6?style=for-the-badge)](https://albubux-game.com/games)
+[![AI Game Generator](https://img.shields.io/badge/AI_GAME_GENERATOR-2563EB?style=for-the-badge)](https://albubux-game.com)
+[![Official Website](https://img.shields.io/badge/ALBUBUX_POWER-111827?style=for-the-badge)](https://albubux-power.com)
+[![Presale](https://img.shields.io/badge/BUBXP_PRESALE-7C3AED?style=for-the-badge)](https://albubux-presale.com)
 
-Albubux is an AI game generator that turns a written idea into a playable 3D browser game. Try it at https://albubux-game.com or play published games at https://albubux-game.com/games.
+[![BNB Smart Chain](https://img.shields.io/badge/BNB_Smart_Chain-BEP--20-F0B90B?style=flat-square)](https://bscscan.com/token/0xE90AdaB34AD3e494e1391959cb6d18c468f2648C)
+[![Independent Audit](https://img.shields.io/badge/Block_Solutions-Audit-16803C?style=flat-square)](https://blocksolutions.tech/audits/albubux-power-bubxp)
+[![Documentation](https://img.shields.io/badge/Technical_Documentation-111827?style=flat-square)](TECHNICAL-GUIDE.md)
 
-BUBXP is in presale at https://albubux-presale.com. Purchased tokens have not been distributed yet, so the project's owner wallet holds nearly 100% of the supply until distribution, within 14 days after Round 4 ends.
+</div>
 
-## Independent security audit
+---
 
-The Albubux Power (BUBXP) smart contract was audited by **Block Solutions**. The auditor's official project profile reports a final audit date of **17 November 2026** (report v1.0), a security score of **87.88/100 (AA)**, and **21 findings, with no critical or high/major findings**. The profile reports 9 findings addressed and confirms verified deployed bytecode.
+## A working AI gaming platform
 
-- [Official audit profile and findings](https://blocksolutions.tech/audits/albubux-power-bubxp)
-- [Full audit report](https://blocksolutions.tech/audits/albubux-power-bubxp/report)
-- [Download the official audit PDF](https://blocksolutions.tech/Albubux%20Power%20(BUBXP)%20Smart%20Contract%20Security%20Audit.pdf)
+**Albubux, developed by Albubux LLC, is building a connected AI gaming ecosystem with a working text-to-3D-game generator at its core.** The generator already turns written ideas into interactive, playable browser games and is currently undergoing testing and refinement ahead of broader release.
 
-The audit is an assessment of the audited contracts, not a guarantee of security. Refer to the auditor's profile for the latest findings, status and scope.
+Instead of starting with an empty game engine, creators can describe their idea in natural language and explore the resulting game directly in a browser. Albubux combines AI-assisted generation, 3D assets, interactive gameplay and cloud infrastructure to make game creation accessible to more people.
 
-## Mainnet deployment
+- [Explore the working generator](https://albubux-game.com)
+- [Play published games](https://albubux-game.com/games)
 
-| | |
-|---|---|
-| Token contract (source verified) | [`0xE90AdaB34AD3e494e1391959cb6d18c468f2648C`](https://bscscan.com/address/0xE90AdaB34AD3e494e1391959cb6d18c468f2648C#code) |
-| PancakeSwap BUBXP/USDT pair | [`0xc9775cA7Bf459F64cf7a3f3eface55145E769aeF`](https://bscscan.com/address/0xc9775cA7Bf459F64cf7a3f3eface55145E769aeF) |
-| Swap receiver helper (source verified) | [`0xAd4e8522974f533757cd130Eb45426f5d8673486`](https://bscscan.com/address/0xAd4e8522974f533757cd130Eb45426f5d8673486#code) |
-| Owner | `0xcc73450Bb469394e3c65c2a952694F8530D0628e` |
-| Deployed | 17 September 2026 |
+### From idea to interactive experience
 
-Deployment transactions and addresses are recorded in [deployments/56-launch.json](./deployments/56-launch.json).
+```mermaid
+flowchart LR
+    A["Describe your idea"] --> B["AI game generation"]
+    B --> C["Playable 3D world"]
+    C --> D["Play, test and refine"]
+    D --> E["Publish and share"]
+```
 
-## Token parameters
+| Game-generation capabilities | Experience |
+| --- | --- |
+| Natural-language game requests | Describe environments, gameplay and creative ideas |
+| Browser-based 3D games | Explore interactive scenes without installing a game engine |
+| Multi-genre generation | Racing, adventure, space, action and puzzles |
+| 3D assets and environments | AI-assisted scene construction using a growing asset library |
+| AI-assisted game logic | Gameplay mechanics and interactive objects |
+| Game sharing | Discover published games and share browser links |
+
+The product roadmap expands this foundation toward richer editing, collaboration, multiplayer, publishing and creator monetization.
+
+## Albubux Power (BUBXP)
+
+Albubux Power is the blockchain utility layer designed to connect the gaming platform with token-based participation, holding points and future ecosystem services.
+
+### Token specifications
 
 | Parameter | Value |
-|---|---|
-| Name / symbol | Albubux Power / BUBXP |
+| --- | --- |
+| Token name | Albubux Power |
+| Symbol | BUBXP |
+| Network | BNB Smart Chain |
+| Standard | BEP-20 |
 | Decimals | 18 |
-| Total supply | 1,000,000,000 BUBXP — fixed forever, no mint function exists |
-| Trading pair | BUBXP / USDT (PancakeSwap V2) |
+| Fixed supply | 1,000,000,000 BUBXP |
 | Buy tax | 0% |
 | Wallet-to-wallet transfer tax | 0% |
-| Sell tax | Dynamic, 0–5%, derived from pooled liquidity |
-| Tax destination | 100% converted to liquidity; LP tokens burned to `0x…dEaD` |
-| Holding points | 0.0001% of total supply held for 1 day = 1 point (1,000 BUBXP per day) |
-| Liquidity-conversion threshold | 100,000 BUBXP (adjustable by the owner, max 1% of supply) |
+| Sell tax | Dynamic 0–5%, based on pooled liquidity |
+| Trading pair | BUBXP / USDT (PancakeSwap V2) |
+| Liquidity mechanism | Applicable sell tax converted into liquidity; resulting LP tokens sent to the burn address |
 
-### Dynamic sell tax tiers
+**Verified token contract:** [`0xE90AdaB34AD3e494e1391959cb6d18c468f2648C`](https://bscscan.com/address/0xE90AdaB34AD3e494e1391959cb6d18c468f2648C#code)
 
-Measured as the USD value of the pooled liquidity (twice the USDT reserve), read from a checkpoint
-that refreshes at most every 30 minutes. The rate moves in both directions — it falls as
-liquidity grows and rises again if liquidity shrinks.
+### Holding points and gaming utility
 
-| Pooled liquidity | Sell tax |
-|---|---|
-| below $25,000 | 5% |
-| $25,000 – $50,000 | 4% |
-| $50,000 – $100,000 | 3% |
-| $100,000 – $250,000 | 2% |
-| $250,000 – $500,000 | 1% |
-| $500,000 and above | 0% |
+The smart contract tracks holding points using token balances and elapsed time.
 
-Boundaries favour the holder: exactly $25,000 pays 4%, exactly $500,000 pays 0%. The tiers and the
-5% ceiling are fixed at deployment and cannot be changed by anyone, including the owner.
+> **1 holding point = 1,000 BUBXP held for 24 hours.**
 
-**Manipulation resistance.** A sell always pays the tier from the *previous* committed checkpoint,
-so nothing a transaction does to the pool can change its own tax, and a sudden jump or drop in
-liquidity only takes effect at the next 30-minute checkpoint. Proven on BSC Testnet.
+Points accrue proportionally to holdings and time, without locking tokens. The ecosystem plans to connect eligible points with game-generation credits and loyalty benefits through published program rules.
 
-## Holding points
-
-Points accrue linearly in both balance and time:
-
-```
-points = balance × secondsHeld / (TOKENS_PER_POINT_DAY × 86400)
+```mermaid
+flowchart LR
+    H["BUBXP holdings"] --> P["On-chain holding points"]
+    P --> C["Planned game-credit benefits"]
+    C --> G["AI game creation"]
 ```
 
-`TOKENS_PER_POINT_DAY` is fixed at deployment as `totalSupply / 1,000,000` = 1,000 BUBXP.
+### Token allocation
 
-- Accrual is finalized on both sides of a transfer *before* balances change, so moving tokens
-  between wallets neither creates nor destroys points.
-- Splitting a balance across any number of wallets earns exactly the same total.
-- Selling part of a balance reduces future accrual proportionally; earned points remain.
-- The pool and the token contract itself never earn points.
-- **Points can never block a transfer or a sell.** Tokens are never locked.
-
-Read a holder's live total with `pointsOf(address)`. The value has 18 decimals, so
-`1000000000000000000` = 1 point.
-
-## Owner guide
-
-All owner actions are performed on BscScan: open the token contract → **Contract** → **Write
-Contract** → **Connect to Web3** with the owner wallet.
-
-### Launching the presale (PinkSale / DexSale)
-
-1. **Before the presale finalises**, call `setExemption` with `account` = the presale address
-   shown by the launchpad and `exempt` = `true`. The launchpad adds liquidity from its own
-   contract; without the exemption that transfer is taxed as a sell and the pool opens short.
-2. **After liquidity has been added**, call `refreshLiquidityCheckpoint` (no inputs; anyone may
-   call it). This commits the real liquidity so the correct tier applies from the first trade.
-3. **Once the presale is complete**, call `setExemption` again with the same address and
-   `exempt` = `false`.
-
-### Owner permissions
-
-The owner **can**:
-
-| Function | What it does | Limits |
-|---|---|---|
-| `setExemption(address, bool)` | Exempt an address from the sell tax, or remove it | Max 5 addresses at a time, all listed by `exemptAddresses()`. Cannot be applied to the token contract itself or to the original deployer |
-| `setSwapThreshold(uint256)` | Size of each tax-to-liquidity conversion batch | Between 1 wei and 1% of supply |
-| `transferOwnership(address)` | Hand ownership to another wallet | Single step, effective immediately — double-check the address |
-
-One-way functions, which can only give powers up:
-
-| Function | Effect |
-|---|---|
-| `lockExemptionsForever()` | Clears all exemptions and permanently disables `setExemption`. Irreversible — only use it if no platform contract will ever need an exemption |
-| `renounceOwnership()` | Sets the owner to nobody. Permanently removes every owner function |
-| `renounceDeployerTaxExemption()` | Already executed at launch |
-| `initializePair()` | Already executed at launch |
-
-The owner **cannot** change or raise the tax, pause or restrict trading, blacklist anyone, mint,
-burn or seize anyone's tokens, withdraw liquidity or LP tokens, redirect the collected tax, or
-change the router, the USDT address or the pair.
-
-### Functions anyone can call
-
-| Function | Purpose |
-|---|---|
-| `refreshLiquidityCheckpoint()` | Commit the current pool liquidity (at most once per 30 minutes) |
-| `triggerLiquidityConversion()` | Convert collected tax into liquidity once the threshold is reached |
-
-Auto-liquidity never runs inside a buy or sell, so it can never make a trade fail. It runs
-automatically on wallet-to-wallet transfers, and anyone can trigger it. Collected tax is never
-lost — if conversion is not triggered, it simply waits.
-
-### Useful read functions
-
-`owner()`, `exemptAddresses()`, `exemptionsLocked()`, `isExcludedFromTax(address)`,
-`_currentSellTaxBps()` (current tax in basis points; 500 = 5%), `lastCheckpointLiquidityUsd()`,
-`pointsOf(address)`, `swapThreshold()`.
-
-## Repository layout
-
-```
-contracts/BUBXToken.sol                    the token + BUBXSwapReceiver helper
-contracts/mocks/Mocks.sol                  mocks used only by the unit tests
-test/BUBXToken.test.js                     56 unit tests
-test/integration/PancakeSwapFork.test.js   13 tests against real PancakeSwap on a BSC fork
-scripts/launch-mainnet.js                  mainnet launch: deploy, verify, hand over (resumable)
-scripts/deploy.js                          general deployment (testnet / fork rehearsal)
-scripts/testnet-proof.js                   the 50-check on-chain proof run
-scripts/testnet-exercise.js                first on-chain exercise run
-scripts/build-proof-report.js              builds the proof report PDF from recorded data
-deployments/56-launch.json                 mainnet addresses and transactions
-deployments/97.json                        testnet deployment
-deployments/testnet-proof.json             raw data from the on-chain proof run
+```mermaid
+pie showData
+    title Allocation of 1 billion BUBXP
+    "Presale" : 30
+    "Marketing" : 20
+    "Exchange listings" : 15
+    "Ecosystem reserves" : 15
+    "Rewards" : 15
+    "Team" : 5
 ```
 
-## Running the tests
+| Allocation | Share | BUBXP |
+| --- | ---: | ---: |
+| Presale | 30% | 300,000,000 |
+| Marketing | 20% | 200,000,000 |
+| Exchange listings | 15% | 150,000,000 |
+| Ecosystem reserves | 15% | 150,000,000 |
+| Rewards | 15% | 150,000,000 |
+| Team | 5% | 50,000,000 |
+| **Total** | **100%** | **1,000,000,000** |
 
-```bash
-npm install
-npx hardhat compile
+BUBXP is in its presale phase. Token distribution is scheduled within 14 days after completion of Round 4, with launch liquidity and trading to follow the project's published launch process.
 
-# Unit tests (no network needed)
-npx hardhat test test/BUBXToken.test.js
+[Visit the presale](https://albubux-presale.com) · [Read the official whitepaper](https://albubux-power.com/whitepaper/)
 
-# Integration tests against a BNB Smart Chain mainnet fork (real PancakeSwap router, factory, USDT).
-# Public RPCs prune state quickly, so pin a very recent block:
-FORK_BSC=1 BSC_RPC_URL=https://bsc-dataseed.binance.org FORK_BLOCK_NUMBER=<latest - 20> \
-  npx hardhat test test/integration/PancakeSwapFork.test.js
-```
+## Independent smart contract audit
 
-Deployment requires a `.env` file — see `.env.example`. Never share or commit it.
+The BUBXP smart contract security audit was published by **Block Solutions**. The report details the assessed contracts, findings and remediation status.
+
+| Auditor-reported result | Value |
+| --- | --- |
+| Audit provider | Block Solutions |
+| Report date | 17 November 2026 |
+| Security score | 87.88/100 |
+| Rating | AA |
+| Critical findings | 0 |
+| High / major findings | 0 |
+| Total findings | 21 |
+| Findings addressed | 9 of 21 |
+| Deployed bytecode | Verified, according to the auditor |
+
+[Official auditor profile](https://blocksolutions.tech/audits/albubux-power-bubxp) · [Full report](https://blocksolutions.tech/audits/albubux-power-bubxp/report) · [Audit documentation](AUDIT-REPORT.md)
+
+## Technology and documentation
+
+| Area | Foundation |
+| --- | --- |
+| AI generation | Natural-language requests, generated scenes, assets and game logic |
+| Real-time gaming | Interactive browser-based 3D environments |
+| Cloud infrastructure | Application services, PostgreSQL and digital asset storage |
+| Blockchain | Verified BNB Smart Chain contracts and holding-point accounting |
+| Smart contract engineering | Solidity source, automated tests and on-chain deployment records |
+
+This repository contains the BUBXP smart contract source and technical documentation.
+
+| Resource | Purpose |
+| --- | --- |
+| [Technical guide](TECHNICAL-GUIDE.md) | Contract parameters, dynamic fee tiers, holding points and owner permissions |
+| [Audit report](AUDIT-REPORT.md) | Official audit publication and detailed findings |
+| [Smart contract source](contracts/BUBXToken.sol) | Token and swap receiver implementation |
+| [Mainnet deployment](deployments/56-launch.json) | Deployment transactions and contract addresses |
+| [On-chain test proof](TESTNET-PROOF.md) | BSC Testnet verification evidence |
+| [Tests](test/) | Unit and integration test sources |
+| [Contract change history](CHANGES.md) | Technical changes and rationale |
+| [Whitepaper](https://albubux-power.com/whitepaper/) | Official project whitepaper |
+
+## Product roadmap
+
+| Stage | Focus |
+| --- | --- |
+| Foundation | Original Albubux blockchain project and community |
+| Working AI game generator | Playable 3D games, core infrastructure and product testing |
+| Albubux Power | BUBXP presale, launch preparation and holding-point mechanism |
+| Platform expansion | Improved generation, visual quality, editing and accessibility |
+| Creator tools | Collaboration, publishing, multiplayer and marketplace development |
+| Connected ecosystem | Integration of gaming services and token-based loyalty benefits |
+
+## Project background
+
+Albubux Power (BUBXP) is the next generation of the original Albubux (BUBX) project. BUBX and BUBXP are separate contracts. The original BUBX contract remains identifiable on [BscScan](https://bscscan.com/token/0x4843588e66700eD5E2C4F8BC6f9b61E686d9cDa9); current BUBXP documentation, audit and contract source are maintained here. BUBX holders can follow official project communications for migration arrangements.
+
+## Official links
+
+| Resource | Link |
+| --- | --- |
+| Albubux Power | [albubux-power.com](https://albubux-power.com) |
+| AI game generator | [albubux-game.com](https://albubux-game.com) |
+| Published games | [albubux-game.com/games](https://albubux-game.com/games) |
+| BUBXP presale | [albubux-presale.com](https://albubux-presale.com) |
+| Whitepaper | [Official whitepaper](https://albubux-power.com/whitepaper/) |
+| BscScan | [BUBXP token](https://bscscan.com/token/0xE90AdaB34AD3e494e1391959cb6d18c468f2648C) |
+| Independent audit | [Block Solutions](https://blocksolutions.tech/audits/albubux-power-bubxp) |
+| X | [@albubux](https://x.com/albubux) |
+
+---
+
+<div align="center">
+
+**ALBUBUX POWER**
+
+*Imagine it. Generate it. Play it. Power it.*
+
+</div>

@@ -32,6 +32,6 @@ The independent smart contract security audit is published by **Block Solutions*
 - Token contract: [`0xE90AdaB34AD3e494e1391959cb6d18c468f2648C`](https://bscscan.com/address/0xE90AdaB34AD3e494e1391959cb6d18c468f2648C#code)
 - Swap receiver helper: [`0xAd4e8522974f533757cd130Eb45426f5d8673486`](https://bscscan.com/address/0xAd4e8522974f533757cd130Eb45426f5d8673486#code)
 
-The auditor identifies centralization and launch-related risks. Consult the full official report for the individual findings, recommendations, scope and remediation status. The audit and security score do not guarantee the absence of vulnerabilities.
+
 
 Repository documentation: [README.md](./README.md) · [Historical code changes](./CHANGES.md) · [Testnet proof](./TESTNET-PROOF.md) · [Mainnet deployment records](./deployments/56-launch.json).
